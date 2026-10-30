@@ -6,7 +6,7 @@
 > app never asks for access to your contacts. Made for entertainment, and
 > nothing more is claimed for it.
 
-Last updated: 17 September 2026.
+Last updated: 30 October 2026.
 
 ## The games
 
@@ -59,7 +59,8 @@ the collection over time.
 
 - iOS: live on the App Store as "Puzzle Lantern: Daily Games", app id
   6804652103, since 11 September 2026.
-- Android: the project is written but not published.
+- Android: available on Google Play:
+  https://play.google.com/store/apps/details?id=app.tashuk.puzzlelantern
 
 ## What is deliberately not claimed
 
