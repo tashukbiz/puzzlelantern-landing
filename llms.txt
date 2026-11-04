@@ -6,12 +6,11 @@
 > app never asks for access to your contacts. Made for entertainment, and
 > nothing more is claimed for it.
 
-Last updated: 30 October 2026.
+Last updated: 2 November 2026.
 
 ## The games
 
-Four games ship today. Each one is a self-contained module, and new games join
-the collection over time.
+Explore these public game guides:
 
 - **Sudoku** (logic). A complete classic 9x9 grid, not a mini version. Pencil
   marks, unlimited undo, hints, and mistake highlighting you can switch off.
@@ -32,10 +31,27 @@ the collection over time.
   Daily only: there is no More puzzles mode. Ranked on solved words weighted by
   tier, then unspent clues. Time is not part of the ranking.
 
+- **Word Ladder** (word). Solve seven clues and arrange the words so each
+  neighbouring pair changes exactly one letter. Daily only.
+- **Lantern Letters** (word). Use a category to find a hidden word one letter
+  at a time, with six incorrect letters allowed. Daily only.
+- **Hue Harbour** (logic). Move batteries across ten lighthouses; four of the same
+  type power a lighthouse and light its beacon. Three undos and three resets
+  per Daily. Daily only.
+
+Game guides:
+- [Sudoku](https://puzzlelantern.app/games/sudoku/)
+- [Recall](https://puzzlelantern.app/games/recall/)
+- [Vanish](https://puzzlelantern.app/games/vanish/)
+- [Word Sense](https://puzzlelantern.app/games/word-sense/)
+- [Word Ladder](https://puzzlelantern.app/games/word-ladder/)
+- [Lantern Letters](https://puzzlelantern.app/games/lantern-letters/)
+- [Hue Harbour](https://puzzlelantern.app/games/hue-harbour/)
+
 ## How it works
 
 - One Daily puzzle per game per day, identical for every player on that date.
-  Puzzle dates roll over at local midnight.
+  Puzzle dates roll over at 02:00 local time.
 - No archive. Yesterday's puzzle is gone.
 - No daily checklist, no combined score across games and nothing to complete.
   One overall activity streak, kept alive by any single Daily.
@@ -48,7 +64,7 @@ the collection over time.
 
 ## Access and cost
 
-- A new installation plays free for seven days, with no card, no account and no
+- A new installation plays free for seven days, with no card, no signup form and no
   store interaction.
 - After that it needs a subscription.
 - Installations from before the first paid release stay free permanently.
@@ -89,7 +105,7 @@ a measurement of anyone's abilities.
 
 ## Guides
 
-- [Free alternatives to NYT Games, mapped game by game](https://puzzlelantern.app/blog/nyt-games-alternative/):
+- [Alternatives to NYT Games: choose the puzzle you enjoy](https://puzzlelantern.app/blog/nyt-games-alternative/):
   which NYT puzzles are free, which need the subscription, and what to play
   instead of each.
 - [Games like Wordle, but with no words in them](https://puzzlelantern.app/blog/games-like-wordle-but-not-words/):
@@ -99,16 +115,20 @@ a measurement of anyone's abilities.
 ## How to play
 
 - [Sudoku tips for when you are stuck](https://puzzlelantern.app/blog/sudoku-tips-when-stuck/):
-  seven techniques in the order a solver reaches for them, from scanning to the
+  eight techniques to try, from scanning to the
   X-wing.
 - [Sudoku difficulty levels, explained by what they actually measure](https://puzzlelantern.app/blog/sudoku-difficulty-levels-explained/):
   why clue count is not difficulty, and why two apps disagree about one grid.
 
+- [Word Ladder: solve the clues, then connect the words](https://puzzlelantern.app/blog/how-to-play-word-ladder/)
+- [Lantern Letters: find a word one letter at a time](https://puzzlelantern.app/blog/how-to-play-lantern-letters/)
+- [Hue Harbour: make room to power the harbour](https://puzzlelantern.app/blog/how-to-play-hue-harbour/)
+
 ## Behind the games
 
-- [Word Sense: a daily word game where the clues are the score](https://puzzlelantern.app/blog/daily-word-game-with-clues/)
-- [How one Sudoku a day is generated and checked](https://puzzlelantern.app/blog/how-a-daily-sudoku-is-generated/)
-- [Vanish: designing a card that disappears](https://puzzlelantern.app/blog/designing-vanish/)
+- [Word games with sentence clues: a complete Word Sense round](https://puzzlelantern.app/blog/daily-word-game-with-clues/)
+- [How the Daily Sudoku is generated and checked](https://puzzlelantern.app/blog/how-a-daily-sudoku-is-generated/)
+- [Vanish: how the hand and viewing time shape a round](https://puzzlelantern.app/blog/designing-vanish/)
 
 ## Product notes
 

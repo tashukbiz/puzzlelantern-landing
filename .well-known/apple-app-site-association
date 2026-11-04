@@ -5,12 +5,16 @@
       {
         "appID": "C4U32HYQHG.app.tashuk.puzzlelantern",
         "paths": [
-          "/i/*"
+          "/i/*",
+          "/play/*"
         ],
         "components": [
           {
             "/": "/i/*",
             "comment": "Invite links open directly in Puzzle Lantern."
+          },
+          {
+            "/": "/play/*"
           }
         ]
       }
