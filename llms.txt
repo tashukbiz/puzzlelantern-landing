@@ -29,7 +29,7 @@ Explore these public game guides:
   each named from a sentence it has been cut out of. Five clues per word from a
   six-rung catalogue. A wrong guess costs a clue at the same price as asking.
   Daily only: there is no More puzzles mode. Ranked on solved words weighted by
-  tier, then unspent clues. Time is not part of the ranking.
+  tier, then unspent clues. Shorter active time breaks ties.
 
 - **Word Ladder** (word). Solve seven clues and arrange the words so each
   neighbouring pair changes exactly one letter. Daily only.
