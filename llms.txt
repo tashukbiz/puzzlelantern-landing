@@ -6,7 +6,7 @@
 > app never asks for access to your contacts. Made for entertainment, and
 > nothing more is claimed for it.
 
-Last updated: 2 November 2026.
+Last updated: 10 November 2026.
 
 ## The games
 
@@ -64,9 +64,9 @@ Game guides:
 
 ## Access and cost
 
-- A new installation plays free for seven days, with no card, no signup form and no
-  store interaction.
-- After that it needs a subscription.
+- No ads. Ever. Free to start, no credit card required.
+- Your first seven days of play are free. After that, choose a subscription in the app to keep playing. You are charged only if you subscribe.
+- [Ads, accounts and access](https://puzzlelantern.app/blog/puzzle-games-no-ads-no-signup/#access)
 - Installations from before the first paid release stay free permanently.
 - No third-party advertisements and no advertising identifiers, anywhere.
 - Hints are not sold for money. In Sudoku they cost rank instead.
@@ -120,6 +120,7 @@ a measurement of anyone's abilities.
 - [Sudoku difficulty levels, explained by what they actually measure](https://puzzlelantern.app/blog/sudoku-difficulty-levels-explained/):
   why clue count is not difficulty, and why two apps disagree about one grid.
 
+- [Four-letter word ladders with clues and answers](https://puzzlelantern.app/blog/four-letter-word-ladders-with-answers/)
 - [Word Ladder: solve the clues, then connect the words](https://puzzlelantern.app/blog/how-to-play-word-ladder/)
 - [Lantern Letters: find a word one letter at a time](https://puzzlelantern.app/blog/how-to-play-lantern-letters/)
 - [Hue Harbour: make room to power the harbour](https://puzzlelantern.app/blog/how-to-play-hue-harbour/)
